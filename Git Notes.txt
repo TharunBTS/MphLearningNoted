@@ -1,0 +1,47 @@
+Git is a Global information tracker which is mainly used for version control and continuous integration
+
+The structure of the git is - 
+	1. Central repository which is called as GitHub, where a continuous integration is done
+	2. Local repository which will be on a local machine/ system for unit development which is called as Git
+	3. Folder structure - which will be on a local system where actually we develop a code 
+	4. The difference between folder structure and git is 
+		Git - it is a another folder by the name .git, normally we should not directly interact with the .git we can only interact with the git commands.
+		(* Note 1 : whenever we execute any git command your folder should have .git folder if not git command will not work
+		   Note 2 : nested .git folder is not recommended, it can cause error! )
+	5. Whenever the code is developed, the code will be in the local folder , this local folder will be under the .git folder
+	6. Once the code is developed inside your folder structure the code should be transferred to he local repo  by using the git commands. From local repo we can integrate 	   our code the central repository.
+	7. Taking the code from folders to the local repo is called commit.
+	8. from LOCAL REPO TO THE CENTRAL REPO IS CALLED PUSH.
+	9. Once we do push will the code is integrated with the central repo -> false , if multiple people are developing the code  then it can be integrated by Merging the 		   branches. That mean we create a branches for the project.
+	10. Master/ Main branch which is specifically kept for production level code.
+	11. Dev Branch - the branch where the code will be used for development. Dev branch is from main branch.
+	12. From dev branch we create a feature branch and this is actually what they are developing should be named under that branch.
+	13. the developed code goes to the feature branch, integrated code go to the development branch using merge(Pull Request).
+		(* Note 1 : Once the code is merged we should delete the respective feature branch otherwise we'll get merge conflict. And also delete the cloned folder in 		            the local system.
+	14. From folder to local repo we follow 
+		1. git add filename - moves to staging area.
+		2. git commit -m "msg" - it  moves to the local repository.
+		3. git clone <url> - To crate a local repository we can use.
+			git clone <url> == git init and git remote add origin 
+		(* Note 1 : Once we clone before we edit the code we must make sure we are in the respective branch. By default once we clone the control will be in the main 			    branch using - git clone <url> or git switch we should change our branches. While pushing we should also push it in the respective branches.
+
+
+
+Steps : 
+	1. Open GitHub
+	2. Click on new to create a nw repo/ project.
+	3. Give proper name and description.
+	4. Add Readme.md file compulsory because blank repo cannot be cloned.
+	5. Create a project.
+	6. Add team members through Collaborators in the settings (Click on add people and give public git repo name). Once the member accepts the invite they will be able to 	   see the project on the local repo.
+	7. Go to respective folders and right click and select GitBash.
+	8. Once GitBash click open, type git clone https url.
+	9. set global config settings (name, email) for once.
+
+
+
+
+Questions
+	1. design a branching strategy for your project
+	2. pull, rebase, 
+	3. if the branch is not switched and we are edited, how do we revert?
